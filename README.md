@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi there! 👋
 
-<!--
-**YuliyaZabotina/YuliyaZabotina** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**My name is Yuliya Zabotina**.
 
-Here are some ideas to get you started:
+Data Scientist with 4.5 years of experience in industrial
+data analysis, statistical research, engineering hypothesis
+testing, and process optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Open to new opportunities in Data Science and Machine Learning.
+
+### Primary Skills
+
+- **Programming:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, SciPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Statistical Analysis:** Hypothesis Testing, Correlation Analysis
+- **Machine Learning:** Scikit-learn, CatBoost
+
+### Additional Skills
+
+- **MLOps:** MLflow, Apache Airflow
+- **Application Development:** Streamlit
+- **Version Control:** Git, GitHub
+
+### Contacts
+
+- **Email:** [yuliya-zabotina@yandex.ru](mailto:yuliya-zabotina@yandex.ru)
+- **Telegram:** [@julzee](https://t.me/julzee)
