@@ -2,9 +2,7 @@
 
 **My name is Yuliya Zabotina**.
 
-Data Scientist with 4.5 years of experience in industrial
-data analysis, statistical research, engineering hypothesis
-testing, and process optimization.
+Data Scientist with 4.5 years of professional experience in industrial data analysis, statistical research, engineering hypothesis testing, and process optimization, including experience leading an analytics team.
 
 Open to new opportunities in Data Science and Machine Learning.
 
